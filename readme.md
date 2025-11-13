@@ -6,7 +6,7 @@
 
 ## Описание архитектуры
 
-Процессор \textbf{LIM} был спроектирован как простая, но функционально полная архитектура, которая позволяет:
+Процессор LIM был спроектирован как простая, но функционально полная архитектура, которая позволяет:
 - Выполнять базовые арифметические и логические операции.
 - Работать с микропрограммами и микроинструкциями.
 - Гибко управлять регистрами, ALU и управляющим блоком.
@@ -54,7 +54,7 @@ Tento repozitár obsahuje návrh vlastného procesora \textbf{LIM}, ktorý slú�
 
 ## Popis architektúry
 
-Procesor \textbf{LIM} bol navrhnutý ako jednoduchá, ale funkčne kompletná architektúra, ktorá umožňuje:
+Procesor LIM bol navrhnutý ako jednoduchá, ale funkčne kompletná architektúra, ktorá umožňuje:
 - Vykonávanie základných aritmetických a logických operácií.
 - Prácu s mikroporgramami a mikroinštrukciami.
 - Flexibilnú manipuláciu s registrami, ALU a riadiacou jednotkou.
